@@ -1,8 +1,8 @@
-# Library Management System — CS 4376
+# Library Management System — CS 4376 Final Project
 
-This is a **partial Java implementation** of our Library Management System design for CS 4376 (Object-Oriented Analysis and Design). It is a simple console program that demonstrates how the classes in our UML diagrams work together.
+This is a partial Java implementation of our Library Management System design for CS 4376. It is a console program that demonstrates how the classes in our UML diagrams work together.
 
-## Three core use cases
+## Three core use cases implemented
 
 - **Borrow Item:** A member borrows an available book. The system records the loan and due date and marks the copy as borrowed.
 - **Return Item:** A member returns a borrowed copy. The system records the return and updates availability. It also handles a waiting reservation or a late fee when applicable.
@@ -26,9 +26,13 @@ An **item ID** identifies the book title; a **copy ID** identifies its physical 
 
 ## How to run
 
-1. Open the project folder in **VS Code** with a Java JDK installed (Java 16 or newer).
-2. Open `src/Main.java` and click **Run** above `main()`.
-3. Choose an option from the console menu.
+1. Clone this repository and open the project folder in VS Code.
+2. Open a new terminal in VS Code.
+3. Compile the Java files:
+```javac -d out (Get-ChildItem .\src\*.java).FullName
+4. Run the program:
+```java -cp out Main
+5. Choose an option from the console menu to use the library system.
 
 To run the included tests, open a PowerShell terminal in the project folder and enter:
 
