@@ -29,9 +29,15 @@ An **item ID** identifies the book title; a **copy ID** identifies its physical 
 1. Clone this repository and open the project folder in VS Code.
 2. Open a new terminal in VS Code.
 3. Compile the Java files:
-```javac -d out (Get-ChildItem .\src\*.java).FullName
+    ```powershell
+    javac -d out (Get-ChildItem .\src\*.java).FullName
+    ```
+
 4. Run the program:
-```java -cp out Main
+    ```powershell
+    java -cp out Main
+    ```
+
 5. Choose an option from the console menu to use the library system.
 
 To run the included tests, open a PowerShell terminal in the project folder and enter:
