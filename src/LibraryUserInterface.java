@@ -7,7 +7,7 @@ public class LibraryUserInterface {
 
     public LibraryUserInterface(LibraryController controller) { this.controller = controller; }
     public void showMenu() {
-        System.out.println("\n=== CS4376 Library Management System (Java Demo) ===");
+        System.out.println("\n=== Library Management System ===");
         System.out.println("1. Search catalog");
         System.out.println("2. Borrow item");
         System.out.println("3. Return item");
