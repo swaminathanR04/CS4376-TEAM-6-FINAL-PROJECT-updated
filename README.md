@@ -40,14 +40,6 @@ An **item ID** identifies the book title; a **copy ID** identifies its physical 
 
 5. Choose an option from the console menu to use the library system.
 
-To run the included tests, open a PowerShell terminal in the project folder and enter:
-
-```powershell
-New-Item -ItemType Directory -Force out | Out-Null
-javac -d out (Get-ChildItem .\src\*.java).FullName
-java -cp out DemoTests
-```
-
 ## Quick demonstration
 
 1. **Borrow:** Choose `2`, enter `UTD1`, then `BOOK1`. Alice borrows copy `BOOK-1`.
