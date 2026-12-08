@@ -40,7 +40,6 @@ public class LibraryController {
         returnItemOnDate(utdID, copyID, LocalDate.now());
     }
 
-    // Package-private date override makes the overdue case easy to test.
     void returnItemOnDate(String utdID, String copyID, LocalDate date) {
         LibraryMember member = requireMember(utdID);
         Borrowing borrowing = member.getActiveBorrowing(copyID);
